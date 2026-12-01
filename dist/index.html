@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3e8">
+  <meta name="description" content="Jump Search, Counting Sort-ыг алхам бүрээр тоглож сурах DSA221 тоглоом.">
+  <title>Capy Algo Arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <header class="top"><div class="shell top-inner">
+    <a class="brand" href="#top"><span class="brand-icon" aria-hidden="true"><canvas data-capy width="16" height="16"></canvas></span> CAPY<span>ARCADE</span></a>
+    <span class="course">DSA221 <span> / </span> АЛГОРИТМ</span>
+  </div></header>
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pixel-dot"></span> ИНТЕРАКТИВ АЛГОРИТМ</p>
+        <h1 id="title">CAPY ALGO<br><em>ARCADE<span>.</span></em></h1>
+        <p class="intro">Капибаратай хамт тоо хайж, жимс эрэмбэл. Дараагийн алхмыг өөрөө сонгоод, алгоритм яаж ажилладгийг хараарай.</p>
+        <a class="button primary hero-button" href="#arcade">▸ &nbsp; Тоглож эхлэх</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Ногоон нугад толгой дээрээ жүрж тавьсан пиксел капибара">
+        <div class="art-label"><span></span> CAPY'S MEADOW</div>
+      </div>
+    </section>
+
+    <section id="arcade" aria-labelledby="arcade-title">
+      <div class="section-heading"><h2 id="arcade-title">Тоглоомоо сонго</h2><span class="eyebrow">02 ТОГЛООМ</span></div>
+      <div class="modes" aria-label="Алгоритм сонгох">
+        <button class="mode" type="button" data-mode="jump" aria-pressed="true"><span class="mode-icon jump-icon" aria-hidden="true">⌕</span><span><strong>Jump Search</strong><small>Үсэрч хайх</small></span><span class="mode-index" aria-hidden="true">01</span></button>
+        <button class="mode" type="button" data-mode="sort" aria-pressed="false"><span class="mode-icon sort-icon" aria-hidden="true">▥</span><span><strong>Counting Sort</strong><small>Тоолж эрэмбэлэх</small></span><span class="mode-index" aria-hidden="true">02</span></button>
+      </div>
+      <div class="play-layout">
+        <section class="game" aria-labelledby="game-title">
+          <div class="game-header"><div><p class="eyebrow" id="game-category"></p><h3 id="game-title"></h3></div><div class="stage-tag" id="stage"></div></div>
+          <div class="setup"><label for="example">Жишээ</label><select id="example"></select><span id="setup-meta"></span></div>
+          <div class="board" id="board"></div>
+          <div class="turn"><p id="prompt" aria-live="polite"></p><div class="choices" id="choices"></div><p id="feedback" class="feedback" aria-live="polite"></p></div>
+          <div class="controls" aria-label="Алхам удирдах">
+            <button type="button" id="reset" class="button icon-button" aria-label="Эхнээс нь">↺</button>
+            <button type="button" id="back" class="button">Өмнөх</button>
+            <button type="button" id="auto" class="button" aria-pressed="false">▸ Авто</button>
+            <button type="button" id="next" class="button primary">Дараагийн алхам</button>
+            <span id="progress" class="progress"></span>
+          </div>
+        </section>
+        <aside class="notes" aria-labelledby="notes-title">
+          <div class="notes-head"><span aria-hidden="true">✦</span><h3 id="notes-title">Алгоритмын тэмдэглэл</h3></div>
+          <p id="summary"></p>
+          <ol id="steps"></ol>
+          <div class="complexity" id="complexity"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><span class="brand">CAPY<span>ARCADE</span></span><span>DSA221 · Алгоритмын бие даалт</span><a href="#top">Дээш</a></div></footer>
+</body>
+</html>
